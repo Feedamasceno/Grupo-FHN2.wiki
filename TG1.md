@@ -32,6 +32,7 @@ Os principais critérios de qualidade para o produto incluem: a precisão no cad
 _1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);_
 * Fronteira: Aplicativo Hora do Rango de uma franquia de restaurantes.
 * Atores Principais: Cliente e Administrador do Sistema.
+
 ![ObjAtores_TG1](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/9ef8bfaf-5d25-4009-8780-f0ceffe3f85c)
 
 ***
@@ -47,9 +48,11 @@ _2. Descrever os casos de uso de forma resumida;_
 ***
 _3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;_
 
+
 [Especificação do Caso de Uso - Finalizar Reserva](https://docs.google.com/spreadsheets/d/1qJeT5_OyYrLP3Ui1gvXZWu01TLT57R76-WlocH6sKa0/edit?usp=sharing)
 
 ***
 _4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1._
+
 
 ![DiagCasoDeUso_TG1](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/b49d6a68-72c3-4b51-94ba-4e533f31e343)
