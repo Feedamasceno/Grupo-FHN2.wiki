@@ -1,7 +1,9 @@
 **Cenário de negócio / Concepção:**
 
 _1. O problema ou oportunidade percebida;_
-<br>A franquia de restaurantes "Hora do Rango" identificou a necessidade de melhorar a organização das reservas. A gestão das muitas reservas feitas por telefone estava se tornando problemática, resultando frequentemente em reservas duplicadas para a mesma data, horário ou mesa, gerando desconforto para os clientes.
+
+***
+A franquia de restaurantes "Hora do Rango" identificou a necessidade de melhorar a organização das reservas. A gestão das muitas reservas feitas por telefone estava se tornando problemática, resultando frequentemente em reservas duplicadas para a mesma data, horário ou mesa, gerando desconforto para os clientes.
 
 _2. A razão ou justificativa para esta demanda;_
 A necessidade surgiu devido à desorganização das reservas nos restaurantes da franquia e à alta demanda que estava sobrecarregando os funcionários com as reservas por telefone. Além disso, a frequente ocorrência da duplicação de reservas estava causando confusão.
@@ -38,3 +40,5 @@ _3. Descrever 1 caso de uso crítico/mais importante do sistema de forma complet
 
 _4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1._
 ![DiagCasoDeUso_TG1](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/b49d6a68-72c3-4b51-94ba-4e533f31e343)
+
+***
