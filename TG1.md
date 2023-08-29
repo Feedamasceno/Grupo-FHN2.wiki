@@ -1,6 +1,6 @@
 **Cenário de negócio / Concepção:**
 
-***
+
 _1. O problema ou oportunidade percebida;_
 
 A franquia de restaurantes "Hora do Rango" identificou a necessidade de melhorar a organização das reservas. A gestão das muitas reservas feitas por telefone estava se tornando problemática, resultando frequentemente em reservas duplicadas para a mesma data, horário ou mesa, gerando desconforto para os clientes.
@@ -25,14 +25,16 @@ _5. Identifique os principais critérios de qualidade para o produto._
 
 Os principais critérios de qualidade para o produto incluem: a precisão no cadastro de usuários e a validação de dados, o sistema também deve garantir a atualização de reservas para prevenir conflitos. Além disso, os administradores devem ter acesso simultâneo. Esses critérios visam assegurar a integridade dos dados, a confiabilidade das reservas e a eficiência na administração do sistema.
 
-
+***
 **Modelo de caso de uso:**
+
 
 _1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);_
 * Fronteira: Aplicativo Hora do Rango de uma franquia de restaurantes.
 * Atores Principais: Cliente e Administrador do Sistema.
 ![ObjAtores_TG1](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/9ef8bfaf-5d25-4009-8780-f0ceffe3f85c)
 
+***
 _2. Descrever os casos de uso de forma resumida;_
 * Cadastro: um cliente inicia o aplicativo e entra com os dados de cadastro, que são validados e, em seguida, registrados pelo sistema.
 * Login: o cliente entra com os dados de login para ter acesso ao seu perfil.
@@ -42,9 +44,12 @@ _2. Descrever os casos de uso de forma resumida;_
 * Finalizar reserva: o sistema apresenta os detalhes da reserva e após confirmação do cliente, o sistema exibe um código de protocolo e uma confirmação de que a reserva foi efetuada. O sistema atualiza as datas, horários e mesas disponíveis.
 * Cancelar reserva: o cliente entra com o código de protocolo recebido após a confirmação da reserva e seleciona a opção de cancelar reserva e confirmar. O sistema exibe uma confirmação de que a reserva foi cancelada. O sistema atualiza as datas, horários e mesas disponíveis.
 
-
+***
 _3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;_
+
 [Especificação do Caso de Uso - Finalizar Reserva](https://docs.google.com/spreadsheets/d/1qJeT5_OyYrLP3Ui1gvXZWu01TLT57R76-WlocH6sKa0/edit?usp=sharing)
 
+***
 _4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1._
+
 ![DiagCasoDeUso_TG1](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/b49d6a68-72c3-4b51-94ba-4e533f31e343)
