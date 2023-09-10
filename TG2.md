@@ -14,6 +14,7 @@
 
 **Prototipação**
 
-![image](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/fde17f6e-ead7-46d1-8b52-7315d852c2e1)
+![image](https://github.com/Feedamasceno/Grupo-FHN2/assets/114451502/bc9ea96c-6533-4c7a-8eef-8d32d491ec5d)
+
 
 
