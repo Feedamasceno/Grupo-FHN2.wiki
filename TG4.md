@@ -16,7 +16,7 @@ _• Descreva como os padrões foram aplicados e o motivo de sua utilização._
 * O Princípio do Criador que sugere que a ctlReserva é uma boa candidata a ter a responsabilidade de criar instâncias de Reserva. Isso ajuda a manter um baixo acoplamento, pois as dependências entre classes são minimizadas, e facilita a manutenção, pois as regras de criação estão centralizadas.
 
 **Especialista na Informação:**
-* O Princípio do Especialista na Informação sugere que a responsabilidade de realizar uma determinada ação deve ser atribuída à classe que possui a informação necessária para tomar essa ação. Nesse caso, a classe Agenda possui as informações referentes às Datas e Horários disponíveis, enquanto a classe Restaurante possui informações sobre a Unidade e as Mesas disponíveis. Esse princípio ajuda a evitar que as informações se espalhem por todo o sistema e ajuda a manter o encapsulamento.
+* O Princípio do Especialista na Informação sugere que a responsabilidade de realizar uma determinada ação deve ser atribuída à classe que possui a informação necessária para tomar essa ação. Nesse caso, a classe Agenda possui as informações referentes às Datas e Horários disponíveis, enquanto a classe Restaurante possui informações sobre a Lista de Restaurantes e as Mesas disponíveis. Esse princípio ajuda a evitar que as informações se espalhem por todo o sistema e ajuda a manter o encapsulamento.
 
 **Acoplamento Baixo:**
 * O princípio do Acoplamento Baixo destaca a importância de minimizar as dependências entre classes. Isso torna o sistema mais flexível, pois as mudanças em uma classe têm menos impacto em outras classes.
